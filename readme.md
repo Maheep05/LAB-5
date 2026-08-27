@@ -658,8 +658,7 @@ The dark theme provides a modern and visually pleasing appearance while maintain
 
 ---
 
-# 16. Output
-
+# 16. 
 The final application successfully demonstrates the use of basic Android Views.
 
 ### Main Screen
@@ -715,6 +714,8 @@ The application displays a dark-themed Student Registration form containing:
 │             [ X ]             │
 └───────────────────────────────┘
 ```
+<img width="372" height="774" alt="Screenshot 2026-08-27 at 10 46 50 AM" src="https://github.com/user-attachments/assets/83a4a81e-61cc-46de-be54-f99b2df45228" />
+<img width="372" height="774" alt="Screenshot 2026-08-27 at 10 46 45 AM" src="https://github.com/user-attachments/assets/d92dd6bf-1dee-4605-b8b0-950409c79a69" />
 
 ---
 
